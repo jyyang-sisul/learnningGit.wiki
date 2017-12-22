@@ -1,4 +1,6 @@
-초기 설정
+        
+
+        초기 설정
 	git config --global user.name "sky82e"
 	git config --global user.email "sky82e@naver.com"
 
